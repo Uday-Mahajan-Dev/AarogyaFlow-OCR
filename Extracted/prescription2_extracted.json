@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "extraction_method": "ocr_scan",
+  "document_type": "prescription",
+  "text_type": "printed",
+  "page_count": 1,
+  "overall_confidence": 0.87,
+  "ocr_text": ". m\n7.00 to .45\nMBBS (Govt Medical Colege, Thrissur)\n3.30 to 7.30\nM.D.Padis JPMER\nReg.No52547\nCHC,Nemmara\nPh:8086993168\nDate:20-q-2022\nNameASHVIKA\nWeight\nAge.Gender/F\n13.25kq\nClinical Description:\nURTI\nRR-22m\nRS-BILAEE\nAdvice:\nSpCALPOL25O/5mLQ6Hx30\nSyp OELCON 3mL TO9x5\nImage posted on Facebook by Bency.s.d",
+  "patient_name": "ASHVIKA",
+  "date": "20-q-2022",
+  "diagnoses": [
+    "URTI"
+  ],
+  "medications": [
+    {
+      "raw_name": "SpCALPOL25O/5mLQ6Hx30",
+      "dose": "25O/5mL",
+      "frequency": "Q6H",
+      "timing": null,
+      "food_relation": null,
+      "duration": "x30",
+      "confidence": 1.0,
+      "standard_name": "SpCALPOL25O/5mLQ6Hx30",
+      "is_nlem_matched": false,
+      "match_source": "unmatched",
+      "needs_human_verification": true
+    },
+    {
+      "raw_name": "Syp OELCON 3mL TO9x5",
+      "dose": "3mL",
+      "frequency": "TO",
+      "timing": "9x5",
+      "food_relation": null,
+      "duration": null,
+      "confidence": 1.0,
+      "standard_name": "Syp OELCON 3mL TO9x5",
+      "is_nlem_matched": false,
+      "match_source": "unmatched",
+      "needs_human_verification": true
+    }
+  ],
+  "lab_results": [],
+  "clinical_notes": "Clinical Description:\nURTI\nRR-22m\nRS-BILAEE\nAdvice:\nSpCALPOL25O/5mLQ6Hx30\nSyp OELCON 3mL TO9x5",
+  "safety_flags": [],
+  "requires_human_confirmation": false
+}

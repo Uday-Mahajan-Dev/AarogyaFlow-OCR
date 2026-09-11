@@ -1,0 +1,112 @@
+[
+  {
+    "test_name": "HbA1c",
+    "aliases": ["glycated hemoglobin", "hba1c", "a1c", "glycated hb", "hba1c glycated hb", "glycosylated hemoglobin"],
+    "unit": "%",
+    "min_value": 4.0,
+    "max_value": 5.6,
+    "critical_high": 6.5
+  },
+  {
+    "test_name": "Hemoglobin",
+    "aliases": ["hb", "hgb", "haemoglobin", "total hemoglobin"],
+    "unit": "g/dL",
+    "min_value": 13.0,
+    "max_value": 17.0,
+    "critical_low": 7.0
+  },
+  {
+    "test_name": "RBC Count",
+    "aliases": ["rbc", "red blood cell count", "rbc count"],
+    "unit": "million/cmm",
+    "min_value": 4.5,
+    "max_value": 5.5,
+    "critical_low": 3.0
+  },
+  {
+    "test_name": "Hematocrit",
+    "aliases": ["pcv", "packed cell volume", "hematocrit"],
+    "unit": "%",
+    "min_value": 40.0,
+    "max_value": 50.0
+  },
+  {
+    "test_name": "Platelet Count",
+    "aliases": ["platelets", "plt", "platelet count"],
+    "unit": "/cmm",
+    "min_value": 150000.0,
+    "max_value": 410000.0,
+    "critical_low": 50000.0
+  },
+  {
+    "test_name": "Total WBC",
+    "aliases": ["wbc count", "tlc", "total leukocyte count", "wbc"],
+    "unit": "/cmm",
+    "min_value": 4000.0,
+    "max_value": 10000.0,
+    "critical_high": 15000.0
+  },
+  {
+    "test_name": "Cholesterol",
+    "aliases": ["total cholesterol", "chol"],
+    "unit": "mg/dL",
+    "min_value": 100.0,
+    "max_value": 199.0,
+    "critical_high": 240.0
+  },
+  {
+    "test_name": "Triglycerides",
+    "aliases": ["triglyceride", "tg", "trig"],
+    "unit": "mg/dL",
+    "min_value": 50.0,
+    "max_value": 149.0,
+    "critical_high": 200.0
+  },
+  {
+    "test_name": "HDL Cholesterol",
+    "aliases": ["hdl", "good cholesterol"],
+    "unit": "mg/dL",
+    "min_value": 40.0,
+    "max_value": 60.0
+  },
+  {
+    "test_name": "Direct LDL",
+    "aliases": ["ldl", "ldl cholesterol", "direct ldl"],
+    "unit": "mg/dL",
+    "min_value": 50.0,
+    "max_value": 99.0,
+    "critical_high": 130.0
+  },
+  {
+    "test_name": "Creatinine, Serum",
+    "aliases": ["creatinine", "s. creatinine", "creat", "serum creatinine"],
+    "unit": "mg/dL",
+    "min_value": 0.66,
+    "max_value": 1.25,
+    "critical_high": 2.0
+  },
+  {
+    "test_name": "Homocysteine, Serum",
+    "aliases": ["homocysteine", "homocysteine, serum", "hcy"],
+    "unit": "micromol/L",
+    "min_value": 6.0,
+    "max_value": 14.8,
+    "critical_high": 15.0
+  },
+  {
+    "test_name": "Vitamin B12",
+    "aliases": ["b12", "cyanocobalamin", "vitamin b12"],
+    "unit": "pg/mL",
+    "min_value": 187.0,
+    "max_value": 833.0,
+    "critical_low": 150.0
+  },
+  {
+    "test_name": "25(OH) Vitamin D",
+    "aliases": ["vit d", "vitamin d", "25-hydroxyvitamin d", "25(oh) vitamin d"],
+    "unit": "ng/mL",
+    "min_value": 30.0,
+    "max_value": 100.0,
+    "critical_low": 10.0
+  }
+]

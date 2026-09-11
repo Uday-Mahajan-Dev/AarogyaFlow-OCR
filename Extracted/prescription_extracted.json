@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "extraction_method": "ocr_scan",
+  "document_type": "prescription",
+  "text_type": "printed",
+  "page_count": 1,
+  "overall_confidence": 0.84,
+  "ocr_text": "...\nBIOPSY NO\nDr.B\ner Hospital\nDR ILRA IRCHAIIMS,NEW DELH\niPITAL\nIRCHNo.302786\n3r\nClinie Pad Lymphoma Lckemta Cinc\nOPR-6\nent\nRep.Date-23/8/2023\n/Unit\nDeL MEDICALONCOLOGY\nCnic o.2023/21052\nAL PREMISES\nym/Dept.\nGeneral\n  \n/Name\nName RAJAN SHARMA\n6886901-\nD.Regn.No\nS/O-SURESH SHARMA\nPhone Na.\nSeAge M/25Y\nf/Date of Birth\nRoom 13 (Shin Momg\nPer/Diagnosis\nia/Date\n/Treatment\nAML\nAcule leukeu\nPlan\n13 AUG2023\nAeseauyl\nMMA+FlOW\nSeuny\nmssmyot\nCYTOGENETt MOLECULAR+\nfon\n28\n22\nBANK\nBC(RFrlU5/LDn IviraI manker\nBM\nBlocK tlw\n3-/ORGAN DONATON-AGFTOFLIFE\n3 af r gf r /Dharamshala faciity is available for outstation patients",
+  "patient_name": "RAJAN SHARMA",
+  "date": "13 AUG2023",
+  "diagnoses": [
+    "AML",
+    "Acule leukeu"
+  ],
+  "medications": [
+    {
+      "raw_name": "MMA+FlOW Seuny mssmyot CYTOGENETt MOLECULAR+ fon",
+      "dose": null,
+      "frequency": null,
+      "timing": null,
+      "food_relation": null,
+      "duration": null,
+      "confidence": 1.0,
+      "standard_name": "MMA+FlOW Seuny mssmyot CYTOGENETt MOLECULAR+ fon",
+      "is_nlem_matched": false,
+      "match_source": "unmatched",
+      "needs_human_verification": true
+    },
+    {
+      "raw_name": "BC(RFrlU5/LDn IviraI manker",
+      "dose": null,
+      "frequency": null,
+      "timing": null,
+      "food_relation": null,
+      "duration": null,
+      "confidence": 1.0,
+      "standard_name": "BC(RFrlU5/LDn IviraI manker",
+      "is_nlem_matched": false,
+      "match_source": "unmatched",
+      "needs_human_verification": true
+    }
+  ],
+  "lab_results": [],
+  "clinical_notes": "Per/Diagnosis AML Acule leukeu Plan 13 AUG2023 Aeseauyl MMA+FlOW Seuny mssmyot CYTOGENETt MOLECULAR+ fon BM Block tlw 3-/ORGAN DONATON-AGFTOFLIFE 3 af r gf r /Dharamshala faciity is available for outstation patients",
+  "safety_flags": [],
+  "requires_human_confirmation": false
+}

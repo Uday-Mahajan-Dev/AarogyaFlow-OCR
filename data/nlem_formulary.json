@@ -1,0 +1,57 @@
+[
+  {
+    "drug_name": "Paracetamol",
+    "aliases": ["crocin", "dolo", "calpol", "pacimol", "metacin", "pcm", "paracip"],
+    "common_doses": ["500mg", "650mg", "1000mg"]
+  },
+  {
+    "drug_name": "Amoxicillin",
+    "aliases": ["amoxil", "mox", "almox", "amocil", "amoxy"],
+    "common_doses": ["250mg", "500mg"]
+  },
+  {
+    "drug_name": "Amoxicillin + Clavulanic Acid",
+    "aliases": ["augmentin", "moxikind-cv", "clavum", "amoxyclav", "moxcv"],
+    "common_doses": ["625mg", "375mg", "1000mg"]
+  },
+  {
+    "drug_name": "Azithromycin",
+    "aliases": ["azithral", "azee", "zithromax", "aziwok", "azitro"],
+    "common_doses": ["250mg", "500mg"]
+  },
+  {
+    "drug_name": "Pantoprazole",
+    "aliases": ["pan", "pantocid", "pantop", "pan-40", "pantosec"],
+    "common_doses": ["40mg", "20mg"]
+  },
+  {
+    "drug_name": "Metformin",
+    "aliases": ["glycomet", "gluformin", "obimet", "glyciphage"],
+    "common_doses": ["500mg", "850mg", "1000mg"]
+  },
+  {
+    "drug_name": "Cetirizine",
+    "aliases": ["cetzine", "okacet", "alercet", "citrizine"],
+    "common_doses": ["5mg", "10mg"]
+  },
+  {
+    "drug_name": "Ibuprofen",
+    "aliases": ["brufen", "ibugesic", "combiflam"],
+    "common_doses": ["200mg", "400mg"]
+  },
+  {
+    "drug_name": "Telmisartan",
+    "aliases": ["telma", "telmikind", "telpres", "telsartan"],
+    "common_doses": ["20mg", "40mg", "80mg"]
+  },
+  {
+    "drug_name": "Atorvastatin",
+    "aliases": ["atorva", "lipitor", "atorlip", "storvas"],
+    "common_doses": ["10mg", "20mg", "40mg"]
+  },
+  {
+    "drug_name": "Montelukast + Levocetirizine",
+    "aliases": ["montair-lc", "montek-lc", "telekast-l", "levocet-m"],
+    "common_doses": ["10mg+5mg"]
+  }
+]
